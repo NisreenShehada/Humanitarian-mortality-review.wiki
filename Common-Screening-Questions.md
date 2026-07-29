@@ -96,5 +96,4 @@ If you encounter a situation that is not covered on this page, please record:
 - The inclusion or exclusion decision you are considering
 - Any relevant text from the paper that may help clarify the decision
 
-Please send this information to **Nisreen Shehada** at **nisreen.shehada24@imperial.ac.uk
-** so that the question can be resolved and the clarification added to this page for all reviewers.
+Please send this information to **Nisreen Shehada** at **nisreen.shehada24@imperial.ac.uk** so that the question can be resolved and the clarification added to this page for all reviewers.
