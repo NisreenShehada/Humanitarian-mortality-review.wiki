@@ -1,22 +1,22 @@
-This page records answers to common eligibility questions raised by reviewers during and after the screening workshop.
+# Common Screening Questions
 
-Please apply these clarifications together with the full inclusion and exclusion criteria. A paper must still meet all other eligibility criteria to be included.
+This page records agreed answers to common eligibility questions raised by reviewers during and after the screening workshop.
 
-If you remain uncertain after checking this page, please record the paper ID and contact the review team before making a final decision.
+Please apply these clarifications together with the full inclusion and exclusion criteria. A paper must meet all other relevant eligibility criteria to be included.
 
 ---
 
 ## 1. The paper reports deaths but does not report DALYs or YLLs
 
-**Case**
+### Case
 
 The paper meets the other eligibility criteria and reports death or mortality as an outcome, but it does not provide information on disability-adjusted life years (DALYs) or years of life lost (YLLs).
 
-**Decision: INCLUDE**
+### Decision: INCLUDE
 
-**Clarification**
+### Clarification
 
-Papers do not need to report DALYs or YLLs to be eligible. These were provided during the workshop as examples of mortality-related measures, rather than as mandatory outcomes.
+Papers do not need to report only DALYs or YLLs to be eligible. These were provided as examples of mortality-related measures and are not mandatory outcomes.
 
 A paper can be included if it reports a relevant measure of death or mortality, such as:
 
@@ -25,55 +25,68 @@ A paper can be included if it reports a relevant measure of death or mortality, 
 - Mortality risk
 - Case-fatality ratio
 - Proportion of participants who died
-- Estimated mortality
+- Survival
+- Excess mortality
+- Estimated mortality burden
 
-The paper should only be excluded on this basis if it does not report any relevant mortality outcome. It may still need to be excluded if it does not meet another eligibility criterion.
+The paper must also meet all remaining eligibility criteria.
 
 ---
 
-## 2. Are stillbirths considered deaths?
+## 2. Are fetal loss and stillbirth considered deaths?
 
-**Case**
+### Case
 
-The paper reports stillbirths or fetal deaths and meets the other eligibility criteria.
+The paper reports fetal loss, fetal death, intrauterine fetal death or stillbirth as an outcome and meets the other eligibility criteria.
 
-**Decision: INCLUDE**
+### Decision: INCLUDE
 
-**Clarification**
+### Clarification
 
-For the purposes of this review, stillbirths are considered a mortality outcome.
+For the purposes of this review, **fetal loss and stillbirth are considered mortality-related outcomes**.
 
-The paper can therefore be included if it reports a measure such as the number, rate, risk or proportion of stillbirths or fetal deaths. As with all records, the paper must also meet the remaining eligibility criteria.
+The paper should therefore be included when it reports or analyses outcomes such as:
+
+- Fetal loss
+- Fetal death
+- Intrauterine fetal death
+- Stillbirth
+- Stillbirth rate
+- Number or proportion of pregnancies resulting in fetal death or stillbirth
+
+As with all records, the paper must also meet the remaining geographical, study-period, and HRP eligibility criteria.
 
 ---
 
 ## 3. The relevant information is only reported in the supplementary material
 
-**Case**
+### Case
 
-The paper meets the other eligibility criteria, but the relevant mortality data are reported in an official supplementary appendix, table, figure or file rather than in the main manuscript.
+The relevant mortality data are reported in an official supplementary appendix, table, figure or file rather than in the main manuscript.
 
-**Decision: INCLUDE**
+### Decision: INCLUDE
 
-**Clarification**
+### Clarification
 
-Supplementary materials are considered part of the publication. If the relevant mortality outcome is presented in the supplementary material, the paper should be included.
+Supplementary materials are considered part of the publication.
 
-Reviewers should check the supplementary files where they are available and note that the relevant information was found in the supplement.
+If an eligible mortality outcome is reported in the supplementary material, the paper should be included, provided that it also meets the remaining eligibility criteria.
 
-However, inclusion is not justified if the supplementary material only refers to mortality estimates from another source and does not report relevant results from the study itself.
+Reviewers should check supplementary files where they are available and note in the screening comments that the relevant information was found in the supplementary material.
+
+However, the paper should not be included if the supplementary material only quotes mortality estimates from another source and does not report or analyse mortality findings from the study itself.
 
 ---
 
 ## 4. The paper only quotes mortality statistics from the Global Burden of Disease study or another source
 
-**Case**
+### Case
 
-The paper quotes or reproduces mortality statistics from the Global Burden of Disease study, WHO or another external source, but does not conduct its own analysis or report original study findings relating to mortality.
+The paper quotes or reproduces mortality statistics from the Global Burden of Disease study, WHO or another external source, but does not conduct its own analysis or report study findings relating to mortality.
 
-**Decision: EXCLUDE**
+### Decision: EXCLUDE
 
-**Clarification**
+### Clarification
 
 Mortality figures presented only as background information or copied from another source are not sufficient for inclusion.
 
@@ -84,9 +97,67 @@ The paper should be excluded when it only:
 - Mentions mortality statistics in the introduction or discussion
 - Uses mortality figures only to provide context for another topic
 
-If the paper uses an existing empirical dataset to conduct a new analysis and reports its own mortality results or estimates, it should not be automatically excluded. In that situation, assess it against the remaining eligibility criteria and flag it for discussion if necessary.
+However, if the paper uses an existing empirical dataset to conduct a new analysis and reports its own mortality findings or estimates, it should not be automatically excluded. Assess it against the remaining eligibility criteria and flag it for discussion if the decision remains uncertain.
 
 ---
+
+## 5. The paper is a systematic review
+
+### Case
+
+The paper is a systematic review that reports or synthesises mortality evidence from one or more eligible HRP countries.
+
+### Decision: INCLUDE AND TAG SEPARATELY
+
+### Clarification
+
+Systematic reviews are eligible when they report or synthesise relevant mortality evidence for one or more eligible countries.
+
+Tag the study separately in the screening sheet so that it can be identified during subsequent analysis.
+
+The review must still meet the geographical, study-period and mortality-outcome criteria.
+
+---
+
+## 6. The paper is a modelling study
+
+### Case
+
+The paper uses a model to estimate or analyse mortality outcomes.
+
+### Decision: DEPENDS ON THE DATA USED
+
+### Clarification
+
+Include the study if its mortality findings are based on empirical data.
+
+Exclude studies that are based entirely on:
+
+- Simulated data
+- Hypothetical scenarios
+- Projection-only analyses
+- Future forecasts without empirical mortality data
+
+Flag the paper for discussion if it is unclear whether the model is informed by empirical data.
+
+---
+
+## 7. The paper reports global or multi-country findings
+
+### Case
+
+The study reports mortality outcomes across multiple countries or at the global or regional level.
+
+### Decision: INCLUDE ONLY IF COUNTRY-SPECIFIC RESULTS ARE REPORTED
+
+### Clarification
+
+The study is eligible only when mortality findings are reported separately for one or more eligible HRP countries.
+
+Exclude the paper when mortality results are presented only as a combined global, regional or multi-country estimate and cannot be attributed to a specific eligible country or a more granular geographical unit.
+
+---
+
 ## Questions not covered on this page
 
 If you encounter a situation that is not covered on this page, please record:
@@ -94,6 +165,6 @@ If you encounter a situation that is not covered on this page, please record:
 - The paper or record ID
 - A brief description of the issue
 - The inclusion or exclusion decision you are considering
-- Any relevant text from the paper that may help clarify the decision
+- Relevant text from the paper, where possible
 
-Please send this information to **Nisreen Shehada** at **nisreen.shehada24@imperial.ac.uk** so that the question can be resolved and the clarification added to this page for all reviewers.
+Please send this information to **Nisreen Shehada** at [nisreen.shehada24@imperial.ac.uk](mailto:nisreen.shehada24@imperial.ac.uk) so that the question can be resolved and added to this page for all reviewers.
