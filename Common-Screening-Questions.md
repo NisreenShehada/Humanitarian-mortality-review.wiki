@@ -158,6 +158,20 @@ Exclude the paper when mortality results are presented only as a combined global
 
 ---
 
+## 8. The paper includes multiple data collection periods, with only some occurring during or after the first HRP year
+
+### Case
+The paper reports data from multiple separate surveys or data collection periods. Some were conducted before the country’s first HRP year, while one or more later surveys were conducted during or after the first HRP year.
+
+**Decision: INCLUDE**
+
+### Clarification
+The paper can be included if the data collected during or after the country’s first HRP year report an eligible mortality-related outcome and the paper meets all other eligibility criteria.
+
+Data collected before the first HRP year would not be considered eligible for the review. During screening, please add a note indicating that only part of the study period meets the HRP timing criterion. This will help ensure that only the eligible data collection period(s) are considered during data extraction.
+
+---
+
 ## Questions not covered on this page
 
 If you encounter a situation that is not covered on this page, please record:
