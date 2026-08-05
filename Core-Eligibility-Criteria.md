@@ -69,7 +69,7 @@ For example, a study using data from Afghanistan must include data collected fro
 | Central African Republic | 2015 |
 | Chad | 2015 |
 | Colombia | 2020 |
-| Democratic Republic of the Congo | 2021 |
+| Democratic Republic of the Congo | 2015 |
 | El Salvador | 2021 |
 | Ethiopia | 2016 |
 | Guatemala | 2021 |
