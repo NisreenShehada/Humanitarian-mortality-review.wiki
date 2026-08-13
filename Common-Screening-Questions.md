@@ -172,6 +172,24 @@ Data collected before the first HRP year would not be considered eligible for th
 
 ---
 
+## 9. The article is not peer-reviewed or is a conference abstract
+
+### Case
+The record is a conference abstract, conference proceeding, poster abstract, preprint, commentary, editorial, letter, or other publication that has not undergone peer review.
+
+### Decision: EXCLUDE
+
+### Clarification
+Only peer-reviewed research articles are eligible for inclusion in this review.
+
+Conference abstracts and other non-peer-reviewed publications should therefore be excluded, even if they appear to report relevant mortality outcomes or otherwise meet the eligibility criteria.
+
+If a conference abstract or non-peer-reviewed record appears to correspond to a later peer-reviewed full-text publication, reviewers should exclude the abstract/non-peer-reviewed record and screen the peer-reviewed publication separately if it is available in the dataset.
+
+If you are unsure whether a publication has been peer-reviewed, flag the record for discussion and contact us.
+
+---
+
 ## Questions not covered on this page
 
 If you encounter a situation that is not covered on this page, please record:
