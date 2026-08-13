@@ -62,42 +62,41 @@ For example, a study using data from Afghanistan must include data collected fro
 | Country | First eligible HRP year |
 |---|---:|
 | Afghanistan | 2016 |
-| Bangladesh | 2021 |
-| Burkina Faso | 2020 |
-| Burundi | 2021 |
-| Cameroon | 2018 |
-| Central African Republic | 2015 |
-| Chad | 2015 |
+| Bangladesh | 2016 |
+| Burkina Faso | 2016 |
+| Burundi | 2016 |
+| Cameroon | 2016 |
+| Central African Republic | 2016 |
+| Chad | 2016 |
 | Colombia | 2020 |
-| Democratic Republic of the Congo | 2015 |
+| Democratic Republic of the Congo | 2016 |
+| Djibouti | 2016 |
 | El Salvador | 2021 |
-| Ethiopia | 2016 |
-| Guatemala | 2021 |
+| Ethiopia | 2017 |
+| The Gambia | 2016 |
+| Guatemala | 2016 |
 | Haiti | 2016 |
-| Honduras | 2021 |
-| Iraq | 2015 |
-| Kenya | 2015 |
-| Libya | 2015 |
-| Madagascar | 2015 |
+| Honduras | 2016 |
+| Iraq | 2016 |
+| Libya | 2016 |
 | Mali | 2016 |
 | Mauritania | 2016 |
-| Mozambique | 2015 |
+| Mozambique | 2019 |
 | Myanmar | 2016 |
 | Niger | 2016 |
 | Nigeria | 2016 |
-| Occupied Palestinian Territory | 2017 |
+| Occupied Palestinian Territory | 2016 |
 | Pakistan | 2021 |
-| Peru | 2016 |
 | Republic of the Congo | 2017 |
-| Senegal | 2017 |
-| Somalia | 2018 |
-| South Sudan | 2018 |
-| Sudan | 2018 |
-| Syrian Arab Republic (Syria) | 2018 |
-| Ukraine | 2018 |
+| Senegal | 2016 |
+| Somalia | 2016 |
+| South Sudan | 2016 |
+| Sudan | 2016 |
+| Syrian Arab Republic (Syria) | 2016 |
+| Ukraine | 2016 |
 | Venezuela (Bolivarian Republic of) | 2019 |
-| Yemen | 2018 |
-| Zimbabwe | 2019 |
+| Yemen | 2016 |
+| Zimbabwe | 2016 |
 
 
 ## Exclusion criteria
