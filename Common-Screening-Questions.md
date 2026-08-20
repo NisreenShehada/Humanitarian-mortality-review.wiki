@@ -158,17 +158,29 @@ Exclude the paper when mortality results are presented only as a combined global
 
 ---
 
-## 8. The paper includes multiple data collection periods, with only some occurring during or after the first HRP year
+## 8. The paper includes data collection periods spanning before and during/after the first HRP year
 
 ### Case
-The paper reports data from multiple separate surveys or data collection periods. Some were conducted before the country’s first HRP year, while one or more later surveys were conducted during or after the first HRP year.
 
-**Decision: INCLUDE**
+The paper reports data from multiple separate surveys or data collection periods, or from a single data collection period that spans both before and during/after the country’s first HRP year.
+
+**Decision: INCLUDE only if mortality data from the eligible period can be identified separately.**
 
 ### Clarification
+
 The paper can be included if the data collected during or after the country’s first HRP year report an eligible mortality-related outcome and the paper meets all other eligibility criteria.
 
-Data collected before the first HRP year would not be considered eligible for the review. During screening, please add a note indicating that only part of the study period meets the HRP timing criterion. This will help ensure that only the eligible data collection period(s) are considered during data extraction.
+If the study includes data from both before and during/after the first HRP year, the mortality data for the eligible period must be **reported separately**, either by year or by clearly defined time periods.
+
+For example, if a study collected data from **2014–2018** and the country’s first HRP year was **2018**:
+
+- If mortality outcomes are reported separately for each year, including 2018 → **INCLUDE**. Only the eligible 2018 data should be considered.
+- If the paper reports only one overall mortality estimate for the entire 2014–2018 period, with no way to separate the 2018 mortality data from the earlier years → **EXCLUDE**.
+- If the study divides the data into distinct periods (e.g., pre/post an event) and mortality outcomes for a period occurring during or after the first HRP year are reported separately → **INCLUDE**.
+
+Data collected before the first HRP year would not be considered eligible for the review.
+
+During screening, please add a note indicating which part of the study period meets the HRP timing criterion. This will help ensure that only the eligible data collection period(s) are considered during data extraction.
 
 ---
 
