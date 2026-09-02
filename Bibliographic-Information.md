@@ -1,5 +1,3 @@
-# Bibliographic Information
-
 This page provides guidance for completing the **Source** section of the data extraction form.
 
 ## Please note
