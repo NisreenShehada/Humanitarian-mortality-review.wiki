@@ -8,10 +8,10 @@ The guidance covers both the **screening** and **data extraction** stages of the
 
 ## Screening guidance
 
-### 1. [Core Eligibility Criteria](LINK)
+### 1. [[Core Eligibility Criteria]]
 Review the inclusion and exclusion criteria before beginning screening.
 
-### 2. [Common Screening Questions](LINK)
+### 2. [[Common Screening Questions]]
 Consult the agreed answers to questions raised during and after the screening workshops.
 
 ---
