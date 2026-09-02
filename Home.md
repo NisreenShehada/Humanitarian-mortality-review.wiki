@@ -24,6 +24,8 @@ The guidance follows the same order as the data extraction form. Each page provi
 
 ## Guidance pages
 
+[[Common Data Extraction Guidance]]
+
 1. [[Data Extraction - Bibliographic Information]]
 2. [[Data Extraction - Context and Setting]]
 3. [[Data Extraction - Study Population]]
