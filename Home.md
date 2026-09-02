@@ -24,9 +24,8 @@ The guidance follows the same order as the data extraction form. Each page provi
 
 ## Guidance pages
 
-# **[[Common Data Extraction Guidance]]**
-
-1. [[Data Extraction - Bibliographic Information]]
+- **[[Common Data Extraction Guidance]]**
+1. [Bibliographic Information](https://github.com/NisreenShehada/Humanitarian-mortality-review/wiki/Bibliographic-Information)
 2. [[Data Extraction - Context and Setting]]
 3. [[Data Extraction - Study Population]]
 4. [[Data Extraction - Methods]]
