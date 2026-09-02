@@ -16,32 +16,25 @@ Consult the agreed answers to questions raised during and after the screening wo
 
 ---
 
-## Data extraction guidance
+# Data Extraction Guidance
 
-The data extraction guidance follows the same order as the data extraction form. Please refer to the relevant section below for definitions, response options, extraction instructions, and examples.
+This section provides guidance for completing the data extraction form for the **Causes of Mortality in Humanitarian Crises** review.
 
-### 1. Bibliographic information
+The guidance follows the same order as the data extraction form. Each page provides definitions, instructions, response options, and examples to support consistent data extraction across reviewers.
 
-### 2. Context – setting
+## Guidance pages
 
-### 3. Study population
-
-### 4. Methods
-
-### 5. Mortality ascertainment and cause-of-death categories
-
-### 6. Evaluation of mortality estimation and reporting bias
-
-### 7. Comparison group
-
-### 8. Mortality outcomes
-
-### 9. Cause-of-death classification
-
-### 10. Quality assessment
-
-### 11. Common Data Extraction Questions
-
+1. [[Data Extraction – Bibliographic Information]]
+2. [[Data Extraction – Context and Setting]]
+3. [[Data Extraction – Study Population]]
+4. [[Data Extraction – Methods]]
+5. [[Data Extraction – Mortality Ascertainment and Cause-of-Death Categories]]
+6. [[Data Extraction – Evaluation of Mortality Estimation and Reporting Bias]]
+7. [[Data Extraction – Comparison Group]]
+8. [[Data Extraction – Mortality Outcomes]]
+9. [[Data Extraction – Cause-of-Death Classification]]
+10. [[Data Extraction – Quality Assessment]]
+11. [[Common Data Extraction Questions]]
 ---
 
 ## Questions not covered in the guidance
