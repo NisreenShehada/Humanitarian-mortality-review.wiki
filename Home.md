@@ -24,16 +24,16 @@ The guidance follows the same order as the data extraction form. Each page provi
 
 ## Guidance pages
 
-1. [[Data Extraction – Bibliographic Information]]
-2. [[Data Extraction – Context and Setting]]
-3. [[Data Extraction – Study Population]]
-4. [[Data Extraction – Methods]]
-5. [[Data Extraction – Mortality Ascertainment and Cause-of-Death Categories]]
-6. [[Data Extraction – Evaluation of Mortality Estimation and Reporting Bias]]
-7. [[Data Extraction – Comparison Group]]
-8. [[Data Extraction – Mortality Outcomes]]
-9. [[Data Extraction – Cause-of-Death Classification]]
-10. [[Data Extraction – Quality Assessment]]
+1. [[Data Extraction - Bibliographic Information]]
+2. [[Data Extraction - Context and Setting]]
+3. [[Data Extraction - Study Population]]
+4. [[Data Extraction - Methods]]
+5. [[Data Extraction - Mortality Ascertainment and Cause-of-Death Categories]]
+6. [[Data Extraction - Evaluation of Mortality Estimation and Reporting Bias]]
+7. [[Data Extraction - Comparison Group]]
+8. [[Data Extraction - Mortality Outcomes]]
+9. [[Data Extraction - Cause-of-Death Classification]]
+10. [[Data Extraction - Quality Assessment]]
 11. [[Common Data Extraction Questions]]
 ---
 
