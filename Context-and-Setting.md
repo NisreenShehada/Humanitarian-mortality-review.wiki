@@ -42,42 +42,51 @@ Select **all that apply**.
 
 ### Response options
 
-- Afghanistan
-- Bangladesh
-- Burkina Faso
-- Burundi
-- Cameroon
-- Central African Republic
-- Chad
-- Colombia
-- Democratic Republic of Congo
-- Djibouti
-- El Salvador
-- Ethiopia
-- Gambia
-- Guatemala
-- Haiti
-- Honduras
-- Iraq
-- Libya
-- Mali
-- Mauritania
-- Mozambique
-- Myanmar
-- Niger
-- Nigeria
-- occupied Palestinian territory
-- Pakistan
-- Republic of Congo
-- Senegal
-- Somalia
-- South Sudan
-- Sudan
-- Syria/Syrian Arab Republic
-- Ukraine
-- Venezuela
-- Yemen
-- Zimbabwe
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Response options
+--
+Afghanistan
+Bangladesh
+Burkina Faso
+Burundi
+Cameroon
+Central African Republic
+Chad
+Colombia
+Democratic Republic of Congo
+Djibouti
+El Salvador
+Ethiopia
+Gambia
+Guatemala
+Haiti
+Honduras
+Iraq
+Libya
+Mali
+Mauritania
+Mozambique
+Myanmar
+Niger
+Nigeria
+occupied Palestinian territory
+Pakistan
+Republic of Congo
+Senegal
+Somalia
+South Sudan
+Sudan
+Syria/Syrian Arab Republic
+Ukraine
+Venezuela
+Yemen
+Zimbabwe
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ### Extraction guidance
 
@@ -94,16 +103,17 @@ The setting where mortality data were collected.
 
 Select **all that apply**.
 
-### Response options
 
-- **Community:** Data collected within the general community rather than a health facility or camp.
-- **Health facility:** Primary healthcare centres, clinics, or outpatient facilities.
-- **Hospital:** Secondary or tertiary healthcare facilities providing inpatient care.
-- **Refugee camp:** A camp established primarily for refugees.
-- **IDP camp:** A camp established primarily for internally displaced persons.
-- **Informal settlement:** Non-formal settlements, including spontaneous or informal displacement sites.
-- **Other**
-- **Not reported**
+| **Response option** | **Definition** |
+|---|---|
+| **Community** | Data collected within the general community rather than a health facility or camp. |
+| **Health facility** | Primary healthcare centres, clinics, or outpatient facilities. |
+| **Hospital** | Secondary or tertiary healthcare facilities providing inpatient care. |
+| **Refugee camp** | A camp established primarily for refugees. |
+| **IDP camp** | A camp established primarily for internally displaced persons. |
+| **Informal settlement** | Non-formal settlements, including spontaneous or informal displacement sites. |
+| **Other** | Any other setting type reported by the authors that is not captured by the predefined options. |
+| **Not reported** | The setting type is not specified or cannot be determined from the information provided by the authors. |
 
 ### Extraction guidance
 
@@ -126,15 +136,24 @@ Select **all that apply**.
 
 ### Response options
 
-- **Armed conflict:** Armed violence, war, civil conflict, or insecurity.
-- **Epidemic/Pandemic:** Infectious disease outbreaks contributing to the humanitarian crisis.
-- **Natural hazard / climate-related crisis:** A humanitarian crisis associated with natural or climate-related hazards, including geophysical, hydrological, meteorological, or climatological events.
-- **Famine/Food insecurity:** Severe food shortages, famine, or acute malnutrition crises.
-- **Political instability:** Political unrest, governance failures, or civil disturbances.
-- **Population displacement:** Large-scale forced displacement due to conflict, disaster, or other crises.
-- **Economic crisis:** Economic collapse or severe financial instability contributing to the humanitarian context.
-- **Other**
-- **Not reported**
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Response option | Definition
+-- | --
+Armed conflict | Armed violence, war, civil conflict, or insecurity.
+Epidemic/Pandemic | Infectious disease outbreaks contributing to the humanitarian crisis.
+Natural hazard / climate-related crisis | A humanitarian crisis associated with natural or climate-related hazards, including geophysical, hydrological, meteorological, or climatological events.
+Famine/Food insecurity | Severe food shortages, famine, or acute malnutrition crises.
+Political instability | Political unrest, governance failures, or civil disturbances.
+Population displacement | Large-scale forced displacement due to conflict, disaster, or other crises.
+Economic crisis | Economic collapse or severe financial instability contributing to the humanitarian context.
+Other | Any crisis driver not captured by the predefined options.
+Not reported | The study does not specify the crisis driver.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ### Important
 
@@ -157,18 +176,27 @@ Select **all that apply**.
 
 ### Response options
 
-- COVID-19
-- Cholera
-- Ebola virus disease
-- Measles
-- Malaria
-- Meningitis
-- Yellow fever
-- Dengue
-- Mpox
-- Poliomyelitis (polio)
-- Other
-- Not specified
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Response option
+--
+COVID-19
+Cholera
+Ebola virus disease
+Measles
+Malaria
+Meningitis
+Yellow fever
+Dengue
+Mpox
+Poliomyelitis (polio)
+Other
+Not specified
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 Select **Not specified** when the study identifies an epidemic, pandemic, or infectious disease outbreak as part of the humanitarian crisis but does not specify the disease or outbreak.
 
@@ -187,21 +215,28 @@ The specific natural or climate-related hazard contributing to the humanitarian 
 
 Select **all that apply**.
 
-### Response options
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Response option | Definition
+-- | --
+Earthquake | A seismic event causing humanitarian impacts.
+Drought | A prolonged period of abnormally low rainfall or water availability affecting populations, livelihoods, food security, or health.
+Flooding | Inundation of normally dry areas resulting in humanitarian impacts.
+Storm/cyclone/hurricane/typhoon | A severe meteorological event involving strong winds and/or rainfall resulting in humanitarian impacts.
+Extreme heat/heatwave | Unusually high temperatures affecting health, livelihoods, or living conditions.
+Extreme rainfall | Unusually heavy or prolonged rainfall contributing to humanitarian impacts.
+Tsunami | Large sea waves caused by seismic or other geological activity.
+Volcanic eruption | Volcanic activity resulting in humanitarian impacts.
+Wildfire | An uncontrolled fire affecting communities, livelihoods, infrastructure, or the environment.
+Desertification/land degradation | Deterioration of land or soil affecting livelihoods, food production, or habitability.
+Sea-level rise/coastal impacts | Coastal impacts including inundation, erosion, or saltwater intrusion associated with rising sea levels.
+Other | Any natural or climate-related hazard not captured by the predefined options.
+Not specified | A natural or climate-related crisis is reported, but the specific hazard is not identified.
 
-- **Earthquake:** A seismic event causing humanitarian impacts.
-- **Drought:** A prolonged period of abnormally low rainfall or water availability affecting populations, livelihoods, food security, or health.
-- **Flooding:** Inundation of normally dry areas resulting in humanitarian impacts.
-- **Storm/cyclone/hurricane/typhoon:** A severe meteorological event involving strong winds and/or rainfall resulting in humanitarian impacts.
-- **Extreme heat/heatwave:** Unusually high temperatures affecting health, livelihoods, or living conditions.
-- **Extreme rainfall:** Unusually heavy or prolonged rainfall contributing to humanitarian impacts.
-- **Tsunami:** Large sea waves caused by seismic or other geological activity.
-- **Volcanic eruption:** Volcanic activity resulting in humanitarian impacts.
-- **Wildfire:** An uncontrolled fire affecting communities, livelihoods, infrastructure, or the environment.
-- **Desertification/land degradation:** Deterioration of land or soil affecting livelihoods, food production, or habitability.
-- **Sea-level rise/coastal impacts:** Coastal impacts including inundation, erosion, or saltwater intrusion associated with rising sea levels.
-- **Other**
-- **Not specified**
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ### Extraction guidance
 
