@@ -1,5 +1,3 @@
-6. Comparison Group
-
 This section collects information about whether the study includes a comparison or control group against which mortality outcomes are compared, the characteristics of the comparator, and how the comparator was selected.
 
 Please extract information as reported by the authors. Where a comparison group is present, record its characteristics and how it was selected. Do not infer the presence or type of a comparison group when this is not reported.
