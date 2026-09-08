@@ -29,8 +29,8 @@ The guidance follows the same order as the data extraction form. Each page provi
 2. [Context and Setting](https://github.com/NisreenShehada/Humanitarian-mortality-review/wiki/Context-and-Setting)
 3. [Study Population](https://github.com/NisreenShehada/Humanitarian-mortality-review/wiki/Study-Population)
 4. [Study Design and Data Collection](https://github.com/NisreenShehada/Humanitarian-mortality-review/wiki/Methods-%E2%80%90-Study-Design-and-Data-Collection)
-5. [[Data Extraction - Mortality Ascertainment and Cause-of-Death Categories]]
-6. [[Data Extraction - Evaluation of Mortality Estimation and Reporting Bias]]
+5. [Mortality Ascertainment and Cause-of-Death Categories](https://github.com/NisreenShehada/Humanitarian-mortality-review/wiki/Mortality-Ascertainment-and-Cause%E2%80%90of%E2%80%90Death-Categories)
+6. [Evaluation of Mortality Estimation and Reporting Bias](https://github.com/NisreenShehada/Humanitarian-mortality-review/wiki/Reporting-Bias)
 7. [[Data Extraction - Comparison Group]]
 8. [[Data Extraction - Mortality Outcomes]]
 9. [[Data Extraction - Cause-of-Death Classification]]
