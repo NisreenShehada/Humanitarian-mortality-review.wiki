@@ -86,7 +86,7 @@ Indicate the classification or coding system used by the authors to classify cau
 > **Important:** Select the classification system explicitly reported by the authors. Do not assume that ICD was used simply because the study reports causes of death.
 
 
-### 8.3.1 Other classification system – specify
+### 8.3.1 Other classification system - specify
 
 If **Other classification system (specify)** is selected in Question 8.3, record the classification or coding system exactly as reported by the authors.
 
@@ -136,7 +136,7 @@ Record the information as reported by the authors.
 
 It is important to distinguish between **how the cause of death was ascertained** and **how the cause was subsequently classified or coded**.
 
-### Cause-of-death ascertainment — Section 4.3
+### Cause-of-death ascertainment - Section 4.3
 
 This refers to **how the study determined the cause of death**.
 
@@ -148,7 +148,7 @@ Examples:
 - Clinical diagnosis
 - Laboratory confirmation
 
-### Cause-of-death classification — Section 8
+### Cause-of-death classification - Section 8
 
 This refers to **how the identified causes of death were classified, coded, or grouped**.
 
