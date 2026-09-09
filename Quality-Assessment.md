@@ -18,7 +18,7 @@ Select **No** when mortality is only reported as a secondary, supplementary, des
 
 ### Examples
 
-**Example 1 — Complete quality assessment**
+**Example 1 - Complete quality assessment**
 
 A mixed-methods study investigates mortality among displaced populations. The quantitative component estimates mortality rates, while the qualitative component explores barriers to mortality reporting.
 
@@ -26,7 +26,7 @@ A mixed-methods study investigates mortality among displaced populations. The qu
 - The study uses both quantitative and qualitative methods.
 - **Quality assessment: Complete the MMAT criteria.**
 
-**Example 2 — Do not complete quality assessment**
+**Example 2 - Do not complete quality assessment**
 
 A study primarily investigates COVID-19 transmission and reports a case fatality rate for one eligible country only in the supplementary material.
 
@@ -34,7 +34,7 @@ A study primarily investigates COVID-19 transmission and reports a case fatality
 - The mortality result is supplementary to the main analysis.
 - **Quality assessment: Do not complete.**
 
-**Example 3 — Complete quality assessment**
+**Example 3 - Complete quality assessment**
 
 A mixed-methods study evaluates a humanitarian health programme, with mortality as one of its primary outcomes. The quantitative component measures mortality outcomes and the qualitative component explores factors affecting mortality reporting.
 
@@ -48,9 +48,9 @@ A mixed-methods study evaluates a humanitarian health programme, with mortality 
 
 For each criterion, select:
 
-- **Yes** — The criterion is adequately addressed.
-- **No** — The criterion is not adequately addressed.
-- **Can't tell** — There is insufficient information in the report to determine whether the criterion is met.
+- **Yes** - The criterion is adequately addressed.
+- **No** - The criterion is not adequately addressed.
+- **Can't tell** - There is insufficient information in the report to determine whether the criterion is met.
 
 ### Screening questions
 
@@ -85,11 +85,11 @@ Where **Can't tell** is selected, briefly explain what information was missing o
 
 ### Example
 
-> **5.1 — Yes:** The authors clearly explain that quantitative mortality estimates were combined with qualitative interviews to understand both the magnitude of mortality and the factors affecting reporting.
+> **5.1 - Yes:** The authors clearly explain that quantitative mortality estimates were combined with qualitative interviews to understand both the magnitude of mortality and the factors affecting reporting.
 >
-> **5.2 — Can't tell:** The qualitative and quantitative findings are presented separately, and it is unclear how they were integrated in the final interpretation.
+> **5.2 - Can't tell:** The qualitative and quantitative findings are presented separately, and it is unclear how they were integrated in the final interpretation.
 >
-> **5.4 — No:** The quantitative results suggest substantial under-reporting, but the study does not discuss the apparent differences between the quantitative estimates and the qualitative findings.
+> **5.4 - No:** The quantitative results suggest substantial under-reporting, but the study does not discuss the apparent differences between the quantitative estimates and the qualitative findings.
 
 ---
 
