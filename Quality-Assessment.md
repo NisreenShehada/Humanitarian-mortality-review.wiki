@@ -1,6 +1,8 @@
 # 9. Quality Assessment
 
-The Quality Assessment section should only be completed when **mortality is a primary outcome of the study**.
+Quality assessment in this review is only conducted for studies in which **mortality is a primary outcome**.
+
+This section will only appear in the data extraction form when **“Yes” is selected for Question 7.1, “Is mortality a primary outcome of the study?”** If **“No”** is selected for Question 7.1, the Quality Assessment section should be skipped.
 
 For mixed-methods studies, this review uses the **Mixed Methods Appraisal Tool (MMAT), version 2018**, focusing on the mixed-methods criteria.
 
