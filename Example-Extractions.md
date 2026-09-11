@@ -145,14 +145,6 @@ The paper also reports the type of facility as **hospital versus non-hospital/he
 
 ---
 
-## 2.3.1 Other setting type
-
-**Extraction: Leave blank**
-
-No setting type outside the predefined options was reported.
-
----
-
 ## 2.4 Crisis driver
 
 **Extraction:**
@@ -189,39 +181,7 @@ No other epidemic or pandemic is reported as a crisis driver.
 
 ---
 
-## 2.4.1.1 Other epidemic/pandemic
-
-**Extraction: Leave blank**
-
-COVID-19 is included in the predefined response options, so no other specification is required.
-
----
-
-## 2.4.2 Natural/climate-related hazard type
-
-**Extraction: Leave blank**
-
-The paper does not report a natural or climate-related hazard contributing to the humanitarian crisis.
-
----
-
-## 2.4.2.1 Other natural/climate-related hazard
-
-**Extraction: Leave blank**
-
-No other natural or climate-related hazard is reported.
-
----
-
-## 2.4.3 Other crisis driver
-
-**Extraction: Leave blank**
-
-No additional crisis driver outside the predefined response options is reported.
-
----
-
-# Key extraction lessons from this example
+## Key extraction lessons from this example
 
 ### 1. Check the eligibility criteria when extracting countries
 
@@ -262,3 +222,225 @@ A multi-country study may contain different crisis contexts across countries.
 Record the overall geographic scale based on the study's geographic coverage, while selecting only countries that are included in the review's predefined eligibility list.
 
 Do not assume that every crisis driver applies to every country unless the authors explicitly state this.
+
+----
+
+# 3. Study Population
+
+This section demonstrates how information about the study population is extracted from the paper.
+
+For this example, the paper includes participants from five countries: Ethiopia, Tanzania, South Africa, the Philippines, and Ukraine. However, only **Ethiopia and Ukraine** are included in the review's predefined eligibility list.
+
+> **Important:** For this review, extract population information only for countries included in the predefined eligibility list. Please refer to the [Core Eligibility Criteria](Core-Eligibility-Criteria) page if you are unsure whether a country is eligible.
+
+---
+
+## 3.1 Population type
+
+**Extraction:**
+
+<img width="648" height="690" alt="3 1" src="https://github.com/user-attachments/assets/cce5cf7e-465a-486e-ac2b-2d581d1dd3f1" />
+
+- Adults
+
+**Why?**
+
+The study included adults aged 18 years and older who were receiving treatment for drug-sensitive tuberculosis (DS-TB).
+
+The authors describe the study population as adults treated for DS-TB. :contentReference[oaicite:0]{index=0}
+
+> **Key extraction point:** Select population categories that explicitly describe or define the study population. Do not select additional categories simply because a characteristic is reported in the paper.
+
+For example, although the paper reports the sex distribution, **Women** and **Men** should not automatically be selected as population types because the study population was not defined specifically as women or men.
+
+---
+
+## 3.2 Population age
+
+### Age unit
+
+**Extraction: Years**
+
+The study population consisted of adults aged 18 years and older.
+
+### Minimum age
+
+**Extraction: 18 years**
+
+The study included participants aged 18 years and older.
+
+### Maximum age
+
+**Extraction: NR**
+
+The paper does not report a maximum age for eligibility.
+
+Although the paper presents an age category of **≥60 years**, this should not be interpreted as a maximum age of 60 years.
+
+<img width="310" height="310" alt="3 2-3 4" src="https://github.com/user-attachments/assets/5710f52c-869a-4016-8834-f75b44116cf6" />
+
+> **Key extraction point:** Do not use the upper limit of an age category as the maximum age of the study population. Record the maximum age as **NR** when no upper age limit is reported.
+
+---
+
+## 3.3 Total number of individuals (N)
+
+**Extraction:**
+
+- **Ethiopia:** 3,827 participants
+- **Ukraine:** 2,968 participants
+
+**Why?**
+
+Table 1 reports the total number of participants separately for each country.
+
+The paper includes participants from five countries, but only **Ethiopia and Ukraine** are included in the review's predefined eligibility list. Therefore, only the participant numbers for these two countries are extracted.
+
+> **Important:** Keep the country-specific numbers separate. Do not combine the Ethiopia and Ukraine populations into a single total.
+
+> **Important:** The total study population and the population used in the mortality-rate analysis are different. The total study population reported for the eligible countries is **3,827 participants in Ethiopia** and **2,968 participants in Ukraine**. The mortality-rate analysis uses smaller denominators, which should be recorded separately under the Mortality Outcomes section.
+
+---
+
+## 3.4 Socioeconomic characteristics
+
+**Extraction:**
+
+- Education level
+- Household assets
+- Socioeconomic quintiles
+- Housing conditions
+
+<img width="620" height="619" alt="3 5" src="https://github.com/user-attachments/assets/0a259d02-652b-4c34-a3fe-6aa5a8322482" />
+
+**Why?**
+
+The paper reports socioeconomic characteristics for **Ethiopia**. Educational attainment and marital status data were available in Ethiopia only. The paper also describes socioeconomic position and an overall measure of relative wealth in its analyses. :contentReference[oaicite:1]{index=1} :contentReference[oaicite:2]{index=2}
+
+No specific socioeconomic characteristics are reported for **Ukraine** in the paper.
+
+> **Key extraction point:** Record socioeconomic characteristics only when they are explicitly reported. If a characteristic is reported for one eligible country but not another, do not assume that it applies to both countries.
+
+---
+
+## 3.5 Socioeconomic characteristics – details
+
+**Extraction:**
+
+**Ethiopia:** Socioeconomic position was assessed using measures including education, household assets, and housing-related characteristics. A wealth index was used as an overall measure of relative wealth and grouped into quintiles.
+
+**Ukraine:** No socioeconomic characteristics were reported.
+
+**Why?**
+
+The authors specifically report educational attainment and socioeconomic position for Ethiopia. They also state that educational attainment and marital status data were available in Ethiopia only. :contentReference[oaicite:3]{index=3}
+
+> **Key extraction point:** Use this field to provide additional details about how socioeconomic characteristics were measured or categorised. Include country-specific information where relevant.
+
+---
+
+## 3.6 Other stratifications
+
+**Extraction:**
+
+- Sex
+- HIV/ART status
+- Previous TB
+- TB diagnosis type
+- Disease site (PTB/EPTB)
+- Geographic area
+
+**Why?**
+
+The paper reports several characteristics used to describe or stratify the study population and/or examine associations with mortality. These include sex, previous TB, disease site, HIV/ART status, and TB diagnosis type. The analyses were conducted separately by country. :contentReference[oaicite:4]{index=4}
+
+For this extraction, only information relating to **Ethiopia and Ukraine** should be considered.
+
+> **Key extraction point:** Use this field for relevant population characteristics or stratifications that do not fit the predefined population-type or socioeconomic categories.
+
+---
+
+## Important distinction: Study population vs mortality analysis population
+
+This paper reports different denominators for the overall study population and the mortality-rate analysis.
+
+### Total study population
+
+For **Question 3.3**, record:
+
+- **Ethiopia:** 3,827 participants
+- **Ukraine:** 2,968 participants
+
+These are the total numbers of participants reported for the two eligible countries.
+
+### Mortality analysis population
+
+The mortality-rate analysis uses smaller denominators:
+
+- **Ethiopia:** 1,718 participants; 130 deaths
+- **Ukraine:** 1,256 participants; 293 deaths
+
+The corresponding mortality rates were:
+
+- **Ethiopia:** 7.6 deaths per 100 person-years
+- **Ukraine:** 23.3 deaths per 100 person-years :contentReference[oaicite:5]{index=5}
+
+> **Important:** Do not use the mortality-analysis denominators as the total study population in Question 3.3. The mortality-analysis denominators should be extracted later under the **Mortality Outcomes** section.
+
+---
+
+## Key extraction lessons from this example
+
+### 1. Only extract eligible countries
+
+The paper includes five countries, but the review's predefined eligibility list includes only **Ethiopia and Ukraine**.
+
+Therefore, population information should only be extracted for these two countries.
+
+Please check the [Core Eligibility Criteria](Core-Eligibility-Criteria) page if you are unsure whether a country is eligible.
+
+### 2. Keep country-specific information separate
+
+When the paper reports information separately by country, keep the information separate.
+
+For example:
+
+- Ethiopia: **3,827 participants**
+- Ukraine: **2,968 participants**
+
+Do not combine these into one total in the text-entry field.
+
+### 3. Distinguish the total population from the analysis population
+
+The total study population is different from the population included in the mortality-rate calculation.
+
+For this paper:
+
+- **Total population:** Ethiopia 3,827; Ukraine 2,968
+- **Mortality analysis population:** Ethiopia 1,718; Ukraine 1,256
+
+These should be recorded under their respective sections.
+
+### 4. Do not infer a maximum age
+
+The paper reports participants aged 18 years and older and presents an age category of ≥60 years.
+
+This does not mean that the maximum age was 60 years.
+
+Therefore:
+
+- **Minimum age:** 18
+- **Maximum age:** NR
+
+### 5. Do not treat every reported characteristic as a population type
+
+The paper reports characteristics such as sex, HIV status, previous TB, and disease site.
+
+These should not automatically be selected as **Population type**. Population type should reflect characteristics that define or explicitly describe the study population.
+
+### 6. Preserve country-specific reporting
+
+If a characteristic is reported for one eligible country but not another, record it as reported rather than assuming that the information applies to both.
+
+For example, educational attainment and marital status data were available in **Ethiopia only**. :contentReference[oaicite:6]{index=6}
+```
