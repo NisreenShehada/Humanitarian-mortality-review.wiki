@@ -1,8 +1,28 @@
+
+# 2. Context and Setting
+
 This page provides guidance for completing the **Context and Setting** section of the data extraction form.
 
 This section captures the geographic context, study setting, and humanitarian crisis affecting the study population.
 
 Please extract information as reported by the authors. Do not infer information that is not reported.
+
+---
+
+## Variables and definitions
+
+| Variable | Definition |
+|---|---|
+| **2.1 Geographic scale** | The geographic level at which the study population or mortality data are represented. |
+| **2.2 Country** | The country or countries in which the study was conducted or for which mortality data are reported. |
+| **2.3 Setting type** | The setting or location where mortality data were collected. |
+| **2.3.1 Other setting type** | Specifies any setting type reported by the authors that is not included in the predefined options. |
+| **2.4 Crisis driver** | The humanitarian crisis or crises affecting the study population. |
+| **2.4.1 Epidemic/pandemic type** | The specific epidemic, pandemic, or infectious disease outbreak contributing to the humanitarian crisis. |
+| **2.4.1.1 Other epidemic/pandemic** | Specifies an epidemic, pandemic, or infectious disease outbreak not included in the predefined options. |
+| **2.4.2 Natural/climate-related hazard type** | The specific natural or climate-related hazard contributing to the humanitarian crisis. |
+| **2.4.2.1 Other natural/climate-related hazard** | Specifies a natural or climate-related hazard not included in the predefined options. |
+| **2.4.3 Other crisis driver** | Specifies a humanitarian crisis driver not included in the predefined options. |
 
 ---
 
