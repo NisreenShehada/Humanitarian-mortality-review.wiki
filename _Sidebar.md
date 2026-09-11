@@ -26,4 +26,5 @@
 
 #### Additional Guidance
 
-[Common Data Extraction Questions](Common-Data-Extraction-Questions)
+- [Common Data Extraction Questions](Common-Data-Extraction-Questions)
+- [Example Extractions](Example-Extractions)
