@@ -75,3 +75,190 @@ The remaining information was extracted from the **full-text paper**:
 | **1.6 Year of publication** | 2025 | Meta Excel |
 
 > **Key point:** For the bibliographic information available in the Meta Excel spreadsheet, use the Meta Excel information rather than copying directly from the PDF. This helps maintain consistency across extractors and avoids formatting errors that can occur when copying text from PDFs.
+
+-----
+# 2. Context and Setting
+
+This section demonstrates how information about the geographic context, study setting, and humanitarian crisis is extracted from the paper.
+
+For this example, the study was conducted across five countries: Ethiopia, the Philippines, South Africa, Tanzania, and Ukraine. The ASCENT trials were conducted at the health facility level and included both small and large, rural and urban facilities. The paper also examined mortality during calendar periods corresponding to the COVID-19 pandemic and the war in Ukraine.
+
+---
+
+## 2.1 Geographic scale
+
+**Extraction: Multi-country**
+
+<img width="336" height="196" alt="context and setting 1" src="https://github.com/user-attachments/assets/c2ab9331-6960-447a-b222-4f4d2856083e" />
+
+**Why?**
+
+The study reports mortality data across more than one country. Therefore, the geographic scale is classified as **Multi-country**.
+
+> **Key extraction point:** Select the geographic scale based on the countries represented in the study and the mortality data being reported.
+
+---
+
+## 2.2 Country
+
+**Extraction:**
+
+- Ethiopia
+- Ukraine
+
+<img width="359" height="823" alt="context and setting 2" src="https://github.com/user-attachments/assets/b892e70b-b699-49d0-bc0a-638b93c3b375" />
+
+The paper includes mortality data from five countries:
+
+- Ethiopia
+- Philippines
+- South Africa
+- Tanzania
+- Ukraine
+
+However, the **Country** variable should only capture countries included in the review's predefined eligibility list.
+
+For this example, **Ethiopia and Ukraine** are included in the predefined list of eligible countries. The Philippines, South Africa, and Tanzania are not included in the eligibility list and should therefore **not** be selected.
+
+> **Important:** Please refer to the [Core Eligibility Criteria](Core-Eligibility-Criteria) page to check which countries are included in the review's predefined eligibility list.
+
+> **Key extraction point:** Do not select a country simply because it is represented in the paper. Only select countries that are included in the review's predefined eligibility list.
+
+---
+
+## 2.3 Setting type
+
+**Extraction:**
+
+- Health facility
+- Hospital
+
+<img width="547" height="547" alt="context and settin setting  type" src="https://github.com/user-attachments/assets/7a567da1-ce36-459a-918b-0162ed33e31b" />
+
+**Why?**
+
+The paper states that the ASCENT trials were cluster-randomised at the **health facility level** and that the participating facilities included both small and large, rural and urban facilities.
+
+The paper also reports the type of facility as **hospital versus non-hospital/health centre in Tanzania**, so **Hospital** is also explicitly represented in the study.
+
+> **Key extraction point:** Select the setting types explicitly reported by the authors. Do not infer a community setting simply because participants were receiving care within their communities.
+
+---
+
+## 2.3.1 Other setting type
+
+**Extraction: Leave blank**
+
+No setting type outside the predefined options was reported.
+
+---
+
+## 2.4 Crisis driver
+
+**Extraction:**
+
+- Armed conflict
+- Epidemic/Pandemic
+
+<img width="328" height="292" alt="2 4" src="https://github.com/user-attachments/assets/42dfcb6e-cea5-4c89-b1cb-b5b25f7e7854" />
+
+
+**Why?**
+
+The paper explicitly examines whether mortality differed by calendar period in relation to the **COVID-19 pandemic** and the **war in Ukraine**.
+
+The authors identify the war in Ukraine as a period of conflict and analyse calendar periods in relation to the COVID-19 pandemic.
+
+> **Key extraction point:** A crisis driver should only be selected when it forms part of the humanitarian crisis or context affecting the study population. Do not select a crisis driver simply because it is mentioned in the background or discussion.
+
+---
+
+## 2.4.1 Epidemic/pandemic type
+
+**Extraction:**
+
+- COVID-19
+
+<img width="793" height="771" alt="2 4 1" src="https://github.com/user-attachments/assets/1b54d22d-afd2-4725-bc99-8e456b5040f6" />
+
+**Why?**
+
+The paper explicitly identifies the **COVID-19 pandemic** as a calendar-period factor examined in relation to mortality.
+
+No other epidemic or pandemic is reported as a crisis driver.
+
+---
+
+## 2.4.1.1 Other epidemic/pandemic
+
+**Extraction: Leave blank**
+
+COVID-19 is included in the predefined response options, so no other specification is required.
+
+---
+
+## 2.4.2 Natural/climate-related hazard type
+
+**Extraction: Leave blank**
+
+The paper does not report a natural or climate-related hazard contributing to the humanitarian crisis.
+
+---
+
+## 2.4.2.1 Other natural/climate-related hazard
+
+**Extraction: Leave blank**
+
+No other natural or climate-related hazard is reported.
+
+---
+
+## 2.4.3 Other crisis driver
+
+**Extraction: Leave blank**
+
+No additional crisis driver outside the predefined response options is reported.
+
+---
+
+# Key extraction lessons from this example
+
+### 1. Check the eligibility criteria when extracting countries
+
+The paper may include countries that are not part of the review's predefined eligibility list.
+
+Only select countries that are included in the review's eligibility criteria.
+
+> **Always check the [Core Eligibility Criteria](Core-Eligibility-Criteria) page if you are unsure whether a country is eligible.**
+
+### 2. Geographic scale and country selection are different
+
+The paper is **multi-country** because it reports mortality data across several countries.
+
+However, the **Country** variable only includes countries from the predefined eligibility list.
+
+For this example:
+
+- **Geographic scale:** Multi-country
+- **Eligible countries selected:** Ethiopia and Ukraine
+- **Countries reported in the paper but not selected:** Philippines, South Africa, Tanzania
+
+### 3. Do not infer setting
+
+The paper explicitly reports health facilities and specifies hospital versus non-hospital/health-centre facilities in Tanzania. These can therefore be captured as setting types.
+
+Do not add **Community** simply because patients may have received treatment while living in the community.
+
+### 4. Only select explicitly reported crisis drivers
+
+The paper explicitly discusses the COVID-19 pandemic and the war in Ukraine. These can therefore be captured as crisis drivers.
+
+Do not add other crisis drivers based on general knowledge about the countries or the broader TB context.
+
+### 5. Country-specific context can exist within a multi-country study
+
+A multi-country study may contain different crisis contexts across countries.
+
+Record the overall geographic scale based on the study's geographic coverage, while selecting only countries that are included in the review's predefined eligibility list.
+
+Do not assume that every crisis driver applies to every country unless the authors explicitly state this.
