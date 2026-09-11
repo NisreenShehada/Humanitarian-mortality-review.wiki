@@ -12,7 +12,7 @@ Please enter information exactly as recorded in the Meta Excel spreadsheet unles
 
 ---
 
-## Variables at a Glance
+## Variables and definitions
 
 | Variable | Definition |
 |---|---|
