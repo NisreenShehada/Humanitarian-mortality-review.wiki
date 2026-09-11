@@ -1,3 +1,4 @@
+# 3. Study Population
 This section collects information about the characteristics of the population included in the study.
 
 Please extract population characteristics as reported by the authors. Where multiple options apply and multiple selections are permitted, select all that apply. Do not infer characteristics that are not explicitly reported.
