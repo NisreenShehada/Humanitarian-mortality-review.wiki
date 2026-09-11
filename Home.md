@@ -41,3 +41,4 @@ The guidance follows the same order as the data extraction form. Each section pr
 ### Additional Guidance
 
 - [Common Data Extraction Questions](Common-Data-Extraction-Questions)
+- [Example Extractions](Example-Extractions)
