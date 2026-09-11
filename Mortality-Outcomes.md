@@ -1,3 +1,4 @@
+# 7. Mortality Outcomes
 This section collects information about the mortality outcomes reported in the study, including the type of mortality measure, the reported estimate or value, and any associated confidence intervals.
 
 Please extract mortality outcomes as reported by the authors. Select all relevant mortality outcome measures reported in the study and record the corresponding estimates and units exactly as reported. Do not calculate or infer mortality estimates that are not provided by the authors.
