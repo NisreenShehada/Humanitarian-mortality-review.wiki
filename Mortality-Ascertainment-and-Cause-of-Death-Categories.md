@@ -1,4 +1,4 @@
-# 4.3 Mortality Ascertainment and Cause-of-Death Categories
+# Methods: 4.3 Mortality Ascertainment and Cause-of-Death Categories
 
 This section collects information about **how causes of death were ascertained** and **how deaths were categorised by the authors**.
 
