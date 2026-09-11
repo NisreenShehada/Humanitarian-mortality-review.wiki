@@ -1,4 +1,5 @@
 # 1. Source
+
 This page provides guidance for completing the **Source** section of the data extraction form.
 
 ## Please note
@@ -8,6 +9,20 @@ Please copy the bibliographic information in this section directly from the **Me
 Copying text directly from PDFs can introduce formatting errors, such as incorrect spacing between words. Using the Meta Excel spreadsheet will help ensure that bibliographic information is recorded consistently across extractors.
 
 Please enter information exactly as recorded in the Meta Excel spreadsheet unless otherwise specified below.
+
+---
+
+## Variables at a Glance
+
+| Variable | Definition |
+|---|---|
+| **1.1 DOI** | The Digital Object Identifier (DOI) assigned to the publication. |
+| **1.2 First author** | The first listed author of the publication. |
+| **1.3 Title** | The full title of the publication. |
+| **1.4 Paper language** | The primary language in which the full-text publication is written. |
+| **1.4.1 Other paper language** | Specifies the paper language when **Other** is selected for Question 1.4. |
+| **1.5 Journal name** | The name of the journal in which the study was published. |
+| **1.6 Year of publication** | The year in which the article was published. |
 
 ---
 
