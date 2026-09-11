@@ -1,20 +1,29 @@
-REVIEW GUIDANCE
+## REVIEW GUIDANCE
 
-SCREENING
-  1. Core Eligibility Criteria
-  2. Common Screening Questions
+### SCREENING
 
-DATA EXTRACTION
-  Common Data Extraction Guidance
+1. [Core Eligibility Criteria](Core-Eligibility-Criteria)
+2. [Common Screening Questions](Common-Screening-Questions)
 
-  1. Bibliographic Information
-  2. Context and Setting
-  3. Study Population
-  4. Methods
-  5. Mortality Ascertainment and Cause-of-Death Categories
-  6. Evaluation of Mortality Estimation and Reporting Bias
-  7. Comparison Group
-  8. Mortality Outcomes
-  9. Quality Assessment
+### DATA EXTRACTION
 
-  Common Data Extraction Questions
+#### General Guidance
+
+[Common Data Extraction Guidance](Common-Data-Extraction-Guidance)
+
+#### Extraction Sections
+
+1. [Source](Source)
+2. [Context and Setting](Context-and-Setting)
+3. [Study Population](Study-Population)
+4. [Study Design and Data Collection](Study-Design-and-Data-Collection)
+5. [Mortality Ascertainment and Cause-of-Death Categories](Mortality-Ascertainment-and-Cause-of-Death-Categories)
+6. [Reporting Bias](Reporting-Bias)
+7. [Comparison Group](Comparison-Group)
+8. [Mortality Outcomes](Mortality-Outcomes)
+9. [Cause-of-Death Classification](Cause-of-Death-Classification)
+10. [Quality Assessment](Quality-Assessment)
+
+#### Additional Guidance
+
+[Common Data Extraction Questions](Common-Data-Extraction-Questions)
