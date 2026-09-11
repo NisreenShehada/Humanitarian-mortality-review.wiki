@@ -59,7 +59,7 @@ The Quality Assessment section should only be completed where **mortality is a p
 
 If mortality is not a primary outcome and is reported only as a secondary, supplementary, or incidental finding, the Quality Assessment section should be skipped.
 
-See [[Data Extraction - Quality Assessment]] for definitions and examples of how to determine whether mortality is a primary outcome.
+See [[Quality Assessment]] for definitions and examples of how to determine whether mortality is a primary outcome.
 
 ## Questions not covered in the guidance
 
