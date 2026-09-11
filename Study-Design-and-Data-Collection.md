@@ -1,3 +1,4 @@
+# 4. Methods: Study Design and Data Collection
 This section collects information about the study design and the methods and timeframe used to collect or estimate mortality data.
 
 Please extract information as reported by the authors. If more than one study design or method was used to collect or estimate mortality data, select all that apply. For the data collection period, record dates and duration at the level of precision reported by the authors and do not infer missing information.
