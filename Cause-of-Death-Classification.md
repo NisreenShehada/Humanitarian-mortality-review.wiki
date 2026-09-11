@@ -1,3 +1,4 @@
+# 8. Cause‐of‐Death Classification
 This section collects information about whether the study focuses on a specific cause of death, the leading causes of death reported by the authors, and how causes of death were classified or coded.
 
 Please extract information as reported by the authors. Record causes of death, classification systems, and classification procedures exactly as described. Do not derive or infer cause-of-death rankings or classifications that are not reported by the authors.
