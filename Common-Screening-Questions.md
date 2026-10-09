@@ -202,6 +202,31 @@ If you are unsure whether a publication has been peer-reviewed, flag the record 
 
 ---
 
+## 10. The study population was displaced from an HRP country into a country without an HRP
+
+### Case
+
+The study reports mortality outcomes for refugees, asylum seekers, migrants or other cross-border displaced populations whose country of origin had a Humanitarian Response Plan, but the mortality data were collected or reported in a host country that did not have an HRP.
+
+### Decision: EXCLUDE unless eligible-country mortality data are reported separately
+
+### Clarification
+
+HRP eligibility should be based on the country or territory where the mortality data or deaths are attributable, not on nationality or country of origin alone.
+
+Include the study only when mortality outcomes can be attributed separately to an eligible HRP country during the eligible period. For example:
+
+- Deaths among internally displaced persons within an eligible HRP country -> **INCLUDE**, if all other criteria are met.
+- A study of refugees from an HRP country after arrival in a non-HRP host country, with mortality outcomes reported only for the host-country setting -> **EXCLUDE**.
+- A mixed study of displaced people in several host countries -> **INCLUDE only** if mortality outcomes are reported separately for one or more eligible HRP countries or deaths occurring in those eligible countries.
+- A study reporting deaths during flight, transit or displacement from an HRP country -> **INCLUDE only** if the deaths can be attributed to the eligible HRP country and eligible period; otherwise flag for discussion.
+
+If the paper reports only that participants came from an HRP country, but the deaths or mortality outcomes occurred in and are attributable to a non-HRP host country, origin-country HRP status is not sufficient for inclusion.
+
+During screening, add a note explaining whether the mortality data are attributable to the eligible HRP country, the host country, or an unclear/mixed location.
+
+---
+
 ## Questions not covered on this page
 
 If you encounter a situation that is not covered on this page, please record:
